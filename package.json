@@ -1,0 +1,16 @@
+{
+  "name": "crud-estudiantes",
+  "version": "1.0.0",
+  "description": "CRUD básico de estudiantes con Node.js y Express",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": ["express", "crud", "estudiantes"],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}
